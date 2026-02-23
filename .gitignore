@@ -1,0 +1,6 @@
+.env
+output/
+__pycache__/
+*.pyc
+login_debug.png
+login_debug.html
